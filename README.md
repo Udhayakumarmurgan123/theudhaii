@@ -33,11 +33,7 @@ class Udhayakumar:
         "Machine Learning", "SQL"
     ]
 
-    currently_learning = [
-        "AWS Cloud",
-        "Deep Learning",
-        "System Design"
-    ]
+   
 
     fun_fact = "Turned financial struggles into fuel 🔥"
 
