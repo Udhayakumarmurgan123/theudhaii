@@ -25,7 +25,7 @@ class Udhayakumar:
     location    = "Coimbatore, Tamil Nadu, India"
     degree      = "BE - Computer Science Engineering (2027)"
     college     = "Sri Krishna College of Technology"
-    cgpa        = 7.92
+    cgpa        = 8
 
     stack = [
         "Python", "Java",
